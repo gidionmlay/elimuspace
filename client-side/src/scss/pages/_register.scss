@@ -1,0 +1,455 @@
+// register.scss
+
+.auth-page {
+    min-height: 100vh;
+    padding-top: 80px; // account for fixed header
+    background-color: $color-navy;
+    font-family: $font-body;
+    color: $color-white;
+}
+
+.auth-container {
+    display: flex;
+    min-height: calc(100vh - 80px); // Subtract header height
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+
+    @media (max-width: $breakpoint-tablet) {
+        flex-direction: column;
+        height: auto;
+    }
+}
+
+// Left Side: Visual Panel
+.auth-visual {
+    flex: 1;
+    background: linear-gradient(135deg, $color-navy 0%, darken($color-navy, 5%) 100%);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 4rem;
+    overflow: hidden;
+    z-index: 1;
+
+    &::before {
+        content: '';
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        background: radial-gradient(circle at 30% 70%, rgba($color-orange, 0.1) 0%, transparent 50%);
+        z-index: -1;
+    }
+
+    .visual-content {
+        position: relative;
+        z-index: 2;
+        max-width: 500px;
+    }
+
+    .visual-headline {
+        font-family: $font-heading;
+        font-size: 4rem;
+        line-height: 1.1;
+        margin-bottom: 1.5rem;
+        color: $color-white;
+        text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+
+        @media (max-width: $breakpoint-tablet) {
+            font-size: 3rem;
+        }
+    }
+
+    .visual-subtext {
+        font-size: 1.25rem;
+        line-height: 1.6;
+        color: $color-text-light;
+    }
+
+    @media (max-width: $breakpoint-tablet) {
+        flex: none;
+        padding: 3rem 2rem;
+        min-height: 250px;
+        align-items: center; // Center content on mobile banner
+        text-align: center;
+    }
+}
+
+.visual-decoration {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+
+    // Abstract floating shapes
+    .floating-shape {
+        position: absolute;
+        border-radius: 50%;
+        background: linear-gradient(45deg, rgba($color-orange, 0.2), rgba($color-white, 0.05));
+        backdrop-filter: blur(5px);
+        animation: floatParticle 10s infinite ease-in-out;
+    }
+
+    .shape-1 {
+        width: 150px;
+        height: 150px;
+        top: 20%;
+        right: 15%;
+        animation-duration: 12s;
+    }
+
+    .shape-2 {
+        width: 100px;
+        height: 100px;
+        bottom: 30%;
+        left: 10%;
+        animation-duration: 8s;
+        animation-delay: 2s;
+        background: rgba($color-white, 0.03);
+    }
+
+    .shape-3 {
+        width: 60px;
+        height: 60px;
+        top: 60%;
+        right: 35%;
+        animation-duration: 15s;
+        animation-delay: 1s;
+    }
+}
+
+@keyframes floatParticle {
+
+    0%,
+    100% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(0, -20px);
+    }
+}
+
+// Right Side: Form Container
+.auth-form-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background-color: lighten($color-navy, 2%);
+    border-left: 1px solid rgba($color-white, 0.05);
+
+    @media (max-width: $breakpoint-tablet) {
+        flex: none;
+        border-left: none;
+        background-color: $color-navy; // Match main bg
+    }
+}
+
+.auth-card {
+    background: rgba($color-navy-light, 0.7);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba($color-white, 0.1);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2), inset 0 1px 0 rgba($color-white, 0.1);
+    border-radius: 20px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    overflow: hidden;
+
+    // Glowing edge effect
+    &::before {
+        content: '';
+        position: absolute;
+        top: -1px;
+        left: -1px;
+        right: -1px;
+        bottom: -1px;
+        border-radius: 20px;
+        padding: 1px;
+        background: linear-gradient(135deg, rgba($color-white, 0.15), transparent 60%);
+        -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+        -webkit-mask-composite: xor;
+        mask-composite: exclude;
+        pointer-events: none;
+    }
+}
+
+.auth-title {
+    font-family: $font-heading;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    color: $color-white;
+}
+
+// Social Login
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+
+    .btn-social {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 0.8rem;
+        background: rgba($color-white, 0.05);
+        border: 1px solid rgba($color-white, 0.1);
+        color: $color-white;
+        border-radius: 50px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+
+        i {
+            margin-right: 0.8rem;
+            font-size: 1.2rem;
+        }
+
+        &:hover {
+            background: rgba($color-white, 0.1);
+            transform: translateY(-2px);
+            border-color: rgba($color-white, 0.3);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+    }
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: rgba($color-white, 0.3);
+    margin: 2rem 0;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    &::before,
+    &::after {
+        content: '';
+        flex: 1;
+        border-bottom: 1px solid rgba($color-white, 0.1);
+    }
+
+    &::before {
+        margin-right: 1rem;
+    }
+
+    &::after {
+        margin-left: 1rem;
+    }
+}
+
+// Form Fields
+.form-group {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.input-wrapper {
+    position: relative;
+
+    .input-icon {
+        position: absolute;
+        left: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+        color: $color-text-light;
+        font-size: 1.2rem;
+        transition: color 0.3s;
+        z-index: 2;
+    }
+
+    .form-input {
+        width: 100%;
+        padding: 1rem 1rem 1rem 3rem; // Left padding for icon
+        background: rgba($color-navy, 0.5);
+        border: 1px solid rgba($color-white, 0.1);
+        border-radius: 12px;
+        color: $color-white;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        outline: none;
+
+        &:focus {
+            border-color: $color-orange;
+            box-shadow: 0 0 15px rgba($color-orange, 0.15);
+            background: rgba($color-navy, 0.8);
+        }
+
+        // Placeholder logic for floating label
+        &:not(:placeholder-shown)+.floating-label,
+        &:focus+.floating-label {
+            top: -10px;
+            left: 10px;
+            font-size: 0.75rem;
+            background: $color-navy-light; // Mask line behind label
+            padding: 0 5px;
+            color: $color-orange;
+        }
+    }
+
+    // Adjusting dropdown specific
+    select.form-input {
+        appearance: none;
+        cursor: pointer;
+        padding-right: 2.5rem; // Space for arrow
+        background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+        background-repeat: no-repeat;
+        background-position: right 1rem center;
+        background-size: 1rem;
+    }
+
+    .floating-label {
+        position: absolute;
+        left: 3rem; // Align with text start
+        top: 50%;
+        transform: translateY(-50%);
+        color: $color-text-light;
+        pointer-events: none;
+        transition: all 0.3s ease;
+        font-size: 1rem;
+        border-radius: 4px;
+    }
+
+    .toggle-password {
+        position: absolute;
+        right: 1rem;
+        top: 50%;
+        transform: translateY(-50%);
+        color: $color-text-light;
+        cursor: pointer;
+        z-index: 2;
+
+        &:hover {
+            color: $color-white;
+        }
+    }
+}
+
+.validation-error {
+    color: #ff4d4d;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+    display: none; // Hidden by default
+    align-items: center;
+
+    &::before {
+        content: '\F332'; // Bootstrap exclam icon
+        font-family: 'bootstrap-icons';
+        margin-right: 0.5rem;
+    }
+}
+
+// Password Strength
+.password-strength {
+    height: 4px;
+    background: rgba($color-white, 0.1);
+    margin-top: 0.8rem;
+    border-radius: 2px;
+    overflow: hidden;
+    position: relative;
+
+    .fill {
+        height: 100%;
+        width: 0; // JS controlled
+        background: #ff4d4d; // Red
+        transition: all 0.3s ease;
+    }
+
+    .strength-text {
+        position: absolute;
+        right: 0;
+        top: -1.75rem; // Move text above bar
+        font-size: 0.75rem;
+        color: $color-text-light;
+        display: none; // Hide initially
+    }
+}
+
+.password-hints {
+    list-style: none;
+    margin: 0.5rem 0 0;
+    padding: 0;
+    font-size: 0.8rem;
+    color: rgba($color-white, 0.4);
+
+    li {
+        margin-bottom: 0.2rem;
+        transition: color 0.3s;
+
+        &.valid {
+            color: $color-orange; // Or a success green content-wise, but brand orange
+        }
+    }
+}
+
+// CTA Button
+.btn-register-submit {
+    margin-top: 1rem;
+    width: 100%;
+    font-size: 1.1rem;
+    padding: 1rem;
+    border: none;
+
+    // Custom gradient for primary button here if not reusing standard
+    background: linear-gradient(135deg, $color-orange 0%, darken($color-orange, 10%) 100%);
+    box-shadow: 0 10px 20px rgba($color-orange, 0.3);
+
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 15px 30px rgba($color-orange, 0.4);
+    }
+}
+
+// Legal & Footer
+.auth-footer {
+    text-align: center;
+    margin-top: 2rem;
+
+    p {
+        color: $color-text-light;
+        font-size: 0.9rem;
+        margin-bottom: 0.5rem;
+    }
+
+    a {
+        color: $color-white;
+        text-decoration: none;
+        position: relative;
+        font-weight: 500;
+
+        &.link-animate {
+            &::after {
+                content: '';
+                display: block;
+                width: 0;
+                height: 1px;
+                background: $color-orange;
+                transition: width 0.3s;
+            }
+
+            &:hover::after {
+                width: 100%;
+            }
+        }
+
+        &:hover {
+            color: $color-orange;
+        }
+    }
+}

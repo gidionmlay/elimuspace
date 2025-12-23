@@ -1,0 +1,690 @@
+[
+    {
+        "id": "full-stack-dev",
+        "slug": "full-stack-dev",
+        "title": "Full-Stack Web Developer",
+        "icon": "bi-code-slash",
+        "category": "technology",
+        "featured": true,
+        "salary_range": "$60k - $120k",
+        "job_demand": "High Growth (+15%)",
+        "short_desc": "Build modern Web 3.0 applications from front to back.",
+        "long_desc": "Become a versatile developer capable of building complete web applications. You'll master front-end interfaces and back-end logic, database management, and deployment strategies.",
+        "level": "Beginner → Job Ready",
+        "time": "6–8 months",
+        "outcomes": [
+            "Frontend Developer",
+            "Backend Developer",
+            "Full-Stack Engineer"
+        ],
+        "skills": [
+            "HTML/CSS/JS",
+            "React",
+            "Node.js",
+            "Databases",
+            "API Design"
+        ],
+        "tools": [
+            "VS Code",
+            "Git",
+            "Postman",
+            "Docker",
+            "Figma"
+        ],
+        "stages": [
+            {
+                "title": "Foundations",
+                "duration": "1 month",
+                "courses": [
+                    {
+                        "id": "web-basics",
+                        "title": "Web Development Basics",
+                        "duration": "10h",
+                        "slug": "web-basics",
+                        "summary": "Learn how the web works, HTML structure, and CSS styling fundamentals."
+                    },
+                    {
+                        "id": "js-intro",
+                        "title": "Introduction to JavaScript",
+                        "duration": "15h",
+                        "slug": "js-intro",
+                        "summary": "Master the core concepts of programming with JavaScript, the language of the web."
+                    }
+                ]
+            },
+            {
+                "title": "Frontend Mastery",
+                "duration": "2 months",
+                "courses": [
+                    {
+                        "id": "react-essentials",
+                        "title": "React JS Essentials",
+                        "duration": "20h",
+                        "slug": "react-essentials",
+                        "summary": "Build dynamic user interfaces with the world's most popular library."
+                    },
+                    {
+                        "id": "responsive-ui",
+                        "title": "Advanced CSS & Layouts",
+                        "duration": "12h",
+                        "slug": "responsive-ui",
+                        "summary": "Create beautiful, responsive layouts using Grid, Flexbox, and Tailwind."
+                    }
+                ]
+            },
+            {
+                "title": "Backend Engineering",
+                "duration": "2 months",
+                "courses": [
+                    {
+                        "id": "node-api",
+                        "title": "Node.js & Express API",
+                        "duration": "18h",
+                        "slug": "node-api",
+                        "summary": "Build robust server-side applications and RESTful APIs."
+                    },
+                    {
+                        "id": "db-design",
+                        "title": "Database Design (SQL & NoSQL)",
+                        "duration": "15h",
+                        "slug": "db-design",
+                        "summary": "Store and manage data efficiently using PostgreSQL and MongoDB."
+                    }
+                ]
+            },
+            {
+                "title": "Job Ready",
+                "duration": "1 month",
+                "courses": [
+                    {
+                        "id": "deployment",
+                        "title": "DevOps & Deployment",
+                        "duration": "8h",
+                        "slug": "deployment",
+                        "summary": "Deploy your apps to the cloud using AWS and CI/CD pipelines."
+                    },
+                    {
+                        "id": "portfolio",
+                        "title": "Capstone Portfolio Project",
+                        "duration": "25h",
+                        "slug": "portfolio",
+                        "summary": "Build a real-world application to showcase to potential employers."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "data-science",
+        "slug": "data-science",
+        "title": "Data Science",
+        "icon": "bi-graph-up-arrow",
+        "category": "data",
+        "featured": true,
+        "salary_range": "$70k - $140k",
+        "job_demand": "Very High (+22%)",
+        "short_desc": "Master data analysis, visualization and machine learning.",
+        "long_desc": "Unlock the power of data. Learn to extract insights, build predictive models, and drive decision-making using Python, statistics, and machine learning techniques.",
+        "level": "Beginner → Intermediate",
+        "time": "4–6 months",
+        "outcomes": [
+            "Data Analyst",
+            "Data Scientist",
+            "ML Engineer"
+        ],
+        "skills": [
+            "Python",
+            "Statistics",
+            "Data Visualization",
+            "Machine Learning",
+            "SQL"
+        ],
+        "tools": [
+            "Jupyter",
+            "Pandas",
+            "scikit-learn",
+            "Tableau",
+            "SQL"
+        ],
+        "stages": [
+            {
+                "title": "Foundations",
+                "duration": "4 weeks",
+                "courses": [
+                    {
+                        "id": "python-basics",
+                        "title": "Python for Data Science",
+                        "duration": "12h",
+                        "slug": "python-basics",
+                        "summary": "Learn Python syntax and data structures specifically for data analysis."
+                    },
+                    {
+                        "id": "math-stats",
+                        "title": "Statistics & Probability",
+                        "duration": "10h",
+                        "slug": "math-stats",
+                        "summary": "Understand the mathematical foundations behind data analysis."
+                    }
+                ]
+            },
+            {
+                "title": "Data Analysis",
+                "duration": "6 weeks",
+                "courses": [
+                    {
+                        "id": "pandas-data",
+                        "title": "Data Analysis with Pandas",
+                        "duration": "15h",
+                        "slug": "pandas-data",
+                        "summary": "Clean, manipulate, and analyze complex datasets."
+                    },
+                    {
+                        "id": "data-viz",
+                        "title": "Data Visualization",
+                        "duration": "10h",
+                        "slug": "data-viz",
+                        "summary": "Tell compelling stories with data using Matplotlib and Seaborn."
+                    }
+                ]
+            },
+            {
+                "title": "Machine Learning",
+                "duration": "2 months",
+                "courses": [
+                    {
+                        "id": "ml-intro",
+                        "title": "Intro to Machine Learning",
+                        "duration": "20h",
+                        "slug": "ml-intro",
+                        "summary": "Build predictive models using regression, classification, and clustering."
+                    },
+                    {
+                        "id": "deep-learning",
+                        "title": "Deep Learning Basics",
+                        "duration": "25h",
+                        "slug": "deep-learning",
+                        "summary": "Explore neural networks and their applications."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "ux-design",
+        "slug": "ux-design",
+        "title": "UX/UI Design",
+        "icon": "bi-palette",
+        "category": "creative",
+        "featured": true,
+        "salary_range": "$55k - $110k",
+        "job_demand": "High (+12%)",
+        "short_desc": "Design intuitive and beautiful digital experiences.",
+        "long_desc": "Learn the art and science of user experience design. From user research and wireframing to high-fidelity prototyping and UI design, master the skills to create products users love.",
+        "level": "Beginner → Professional",
+        "time": "5 months",
+        "outcomes": [
+            "UX Designer",
+            "UI Designer",
+            "Product Designer"
+        ],
+        "skills": [
+            "User Research",
+            "Wireframing",
+            "Prototyping",
+            "UI Design",
+            "Design Systems"
+        ],
+        "tools": [
+            "Figma",
+            "Adobe XD",
+            "Miro",
+            "Sketch",
+            "Whimsical"
+        ],
+        "stages": [
+            {
+                "title": "Principles",
+                "duration": "1 month",
+                "courses": [
+                    {
+                        "id": "design-fund",
+                        "title": "Design Fundamentals",
+                        "duration": "10h",
+                        "slug": "design-fund",
+                        "summary": "Learn color theory, typography, and layout principles."
+                    },
+                    {
+                        "id": "ux-intro",
+                        "title": "Introduction to UX",
+                        "duration": "8h",
+                        "slug": "ux-intro",
+                        "summary": "Understand user-centered design and empathy mapping."
+                    }
+                ]
+            },
+            {
+                "title": "UX Research",
+                "duration": "6 weeks",
+                "courses": [
+                    {
+                        "id": "user-research",
+                        "title": "Conducting User Research",
+                        "duration": "12h",
+                        "slug": "user-research",
+                        "summary": "Learn interviews, surveys, and usability testing methods."
+                    },
+                    {
+                        "id": "info-arch",
+                        "title": "Information Architecture",
+                        "duration": "8h",
+                        "slug": "info-arch",
+                        "summary": "Organize content effectively for better navigation."
+                    }
+                ]
+            },
+            {
+                "title": "Interface Design",
+                "duration": "2 months",
+                "courses": [
+                    {
+                        "id": "figma-mastery",
+                        "title": "Figma Mastery",
+                        "duration": "20h",
+                        "slug": "figma-mastery",
+                        "summary": "Master the industry-standard tool for interface design."
+                    },
+                    {
+                        "id": "prototyping",
+                        "title": "Interactive Prototyping",
+                        "duration": "15h",
+                        "slug": "prototyping",
+                        "summary": "Bring your designs to life with interaction and animation."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "digital-marketing",
+        "slug": "digital-marketing",
+        "title": "Digital Marketing",
+        "icon": "bi-megaphone",
+        "category": "business",
+        "featured": true,
+        "salary_range": "$50k - $95k",
+        "job_demand": "Steady (+8%)",
+        "short_desc": "Master SEO, social media, and online growth strategies.",
+        "long_desc": "Become a digital growth expert. Learn how to reach target audiences, optimize content for search engines, run effective ad campaigns, and analyze marketing performance.",
+        "level": "Beginner → Specialist",
+        "time": "3–4 months",
+        "outcomes": [
+            "Digital Marketer",
+            "SEO Specialist",
+            "Social Media Manager"
+        ],
+        "skills": [
+            "SEO/SEM",
+            "Content Strategy",
+            "Social Media",
+            "Analytics",
+            "Email Marketing"
+        ],
+        "tools": [
+            "Google Analytics",
+            "Ads Manager",
+            "Canva",
+            "Mailchimp",
+            "SEMrush"
+        ],
+        "stages": [
+            {
+                "title": "Core Concepts",
+                "duration": "3 weeks",
+                "courses": [
+                    {
+                        "id": "marketing-101",
+                        "title": "Digital Marketing 101",
+                        "duration": "8h",
+                        "slug": "marketing-101",
+                        "summary": "Overview of the digital marketing landscape and key channels."
+                    }
+                ]
+            },
+            {
+                "title": "Content & Social",
+                "duration": "1 month",
+                "courses": [
+                    {
+                        "id": "social-media",
+                        "title": "Social Media Strategy",
+                        "duration": "12h",
+                        "slug": "social-media",
+                        "summary": "Build brand presence on Instagram, LinkedIn, and Twitter."
+                    },
+                    {
+                        "id": "content-mkt",
+                        "title": "Content Marketing",
+                        "duration": "10h",
+                        "slug": "content-mkt",
+                        "summary": "Create valuable content that attracts and converts."
+                    }
+                ]
+            },
+            {
+                "title": "Performance",
+                "duration": "6 weeks",
+                "courses": [
+                    {
+                        "id": "seo-mastery",
+                        "title": "SEO Mastery",
+                        "duration": "15h",
+                        "slug": "seo-mastery",
+                        "summary": "Rank higher on Google with on-page and off-page SEO."
+                    },
+                    {
+                        "id": "analytics",
+                        "title": "Google Analytics",
+                        "duration": "10h",
+                        "slug": "analytics",
+                        "summary": "Track and measure campaign success."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "cloud-computing",
+        "slug": "cloud-computing",
+        "title": "Cloud Computing",
+        "icon": "bi-cloud",
+        "category": "technology",
+        "featured": false,
+        "salary_range": "$90k - $160k",
+        "job_demand": "Very High (+20%)",
+        "short_desc": "Architect scalable solutions on AWS and Azure.",
+        "long_desc": "The future is in the cloud. Learn to design, deploy, and manage scalable and secure cloud infrastructure using industry leaders like AWS and Azure.",
+        "level": "Intermediate → Professional",
+        "time": "5–6 months",
+        "outcomes": [
+            "Cloud Engineer",
+            "DevOps Engineer",
+            "Solutions Architect"
+        ],
+        "skills": [
+            "AWS/Azure",
+            "Linux",
+            "Networking",
+            "Security",
+            "Infrastructure as Code"
+        ],
+        "tools": [
+            "AWS Console",
+            "Docker",
+            "Kubernetes",
+            "Terraform",
+            "Linux CLI"
+        ],
+        "stages": [
+            {
+                "title": "Cloud Basics",
+                "duration": "1 month",
+                "courses": [
+                    {
+                        "id": "cloud-fund",
+                        "title": "Cloud Computing Fundamentals",
+                        "duration": "10h",
+                        "slug": "cloud-fund",
+                        "summary": "Understand cloud service models (IaaS, PaaS, SaaS) and deployment."
+                    }
+                ]
+            },
+            {
+                "title": "AWS Associate",
+                "duration": "2 months",
+                "courses": [
+                    {
+                        "id": "aws-ec2",
+                        "title": "AWS Compute & Storage",
+                        "duration": "15h",
+                        "slug": "aws-ec2",
+                        "summary": "Master EC2, S3, and RDS services."
+                    },
+                    {
+                        "id": "aws-arch",
+                        "title": "Architecting on AWS",
+                        "duration": "20h",
+                        "slug": "aws-arch",
+                        "summary": "Design highly available and fault-tolerant systems."
+                    }
+                ]
+            },
+            {
+                "title": "DevOps",
+                "duration": "2 months",
+                "courses": [
+                    {
+                        "id": "docker-k8s",
+                        "title": "Docker & Kubernetes",
+                        "duration": "25h",
+                        "slug": "docker-k8s",
+                        "summary": "Containerization and orchestration for microservices."
+                    },
+                    {
+                        "id": "terraform",
+                        "title": "Infrastructure as Code",
+                        "duration": "15h",
+                        "slug": "terraform",
+                        "summary": "Automate infrastructure provisioning with Terraform."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "cyber-security",
+        "slug": "cyber-security",
+        "title": "Cybersecurity",
+        "icon": "bi-shield-lock",
+        "category": "technology",
+        "featured": true,
+        "salary_range": "$85k - $150k",
+        "job_demand": "Critical (+33%)",
+        "short_desc": "Protect systems and networks from digital threats.",
+        "long_desc": "Defend the digital world. Learn to identify vulnerabilities, monitor networks for attacks, and implement robust security measures to protect critical data.",
+        "level": "Beginner → Advanced",
+        "time": "6 months",
+        "outcomes": [
+            "Security Analyst",
+            "Ethical Hacker",
+            "InfoSec Specialist"
+        ],
+        "skills": [
+            "Network Security",
+            "Ethical Hacking",
+            "Cryptography",
+            "Risk Management",
+            "Linux"
+        ],
+        "tools": [
+            "Wireshark",
+            "Metasploit",
+            "Kali Linux",
+            "Burp Suite",
+            "Nmap"
+        ],
+        "stages": [
+            {
+                "title": "Security Core",
+                "duration": "6 weeks",
+                "courses": [
+                    {
+                        "id": "net-sec",
+                        "title": "Network Security Basics",
+                        "duration": "15h",
+                        "slug": "net-sec",
+                        "summary": "Understand protocols, firewalls, and VPNs."
+                    },
+                    {
+                        "id": "linux-sec",
+                        "title": "Linux for Security",
+                        "duration": "12h",
+                        "slug": "linux-sec",
+                        "summary": "Master the command line and file system security."
+                    }
+                ]
+            },
+            {
+                "title": "Offensive Security",
+                "duration": "2 months",
+                "courses": [
+                    {
+                        "id": "ethical-hacking",
+                        "title": "Ethical Hacking Intro",
+                        "duration": "20h",
+                        "slug": "ethical-hacking",
+                        "summary": "Learn penetration testing methodologies."
+                    },
+                    {
+                        "id": "web-sec",
+                        "title": "Web App Security",
+                        "duration": "15h",
+                        "slug": "web-sec",
+                        "summary": "Identify and exploit OWASP Top 10 vulnerabilities."
+                    }
+                ]
+            },
+            {
+                "title": "Defense",
+                "duration": "6 weeks",
+                "courses": [
+                    {
+                        "id": "incident-response",
+                        "title": "Incident Response",
+                        "duration": "12h",
+                        "slug": "incident-response",
+                        "summary": "Detect, analyze, and respond to cyber attacks."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "business-analytics",
+        "slug": "business-analytics",
+        "title": "Business Analytics",
+        "icon": "bi-pie-chart",
+        "category": "business",
+        "featured": false,
+        "salary_range": "$65k - $110k",
+        "job_demand": "High (+10%)",
+        "short_desc": "Drive business growth with data-driven insights.",
+        "long_desc": "Learn to bridge the gap between data and business strategy. Master SQL, Tableau, and Excel to analyze trends and communicate findings to stakeholders.",
+        "level": "Beginner → Intermediate",
+        "time": "4 months",
+        "outcomes": [
+            "Business Analyst",
+            "Operations Manager",
+            "Strategy Consultant"
+        ],
+        "skills": [
+            "SQL",
+            "Excel",
+            "Tableau",
+            "Business Strategy",
+            "Communication"
+        ],
+        "tools": [
+            "Excel",
+            "Tableau",
+            "Power BI",
+            "SQL",
+            "Jira"
+        ],
+        "stages": [
+            {
+                "title": "Analysis Basics",
+                "duration": "1 month",
+                "courses": [
+                    {
+                        "id": "excel-pro",
+                        "title": "Excel for Business",
+                        "duration": "10h",
+                        "slug": "excel-pro",
+                        "summary": "Master advanced formulas and pivot tables."
+                    }
+                ]
+            },
+            {
+                "title": "Data Visualization",
+                "duration": "6 weeks",
+                "courses": [
+                    {
+                        "id": "tableau-fund",
+                        "title": "Tableau Fundamentals",
+                        "duration": "15h",
+                        "slug": "tableau-fund",
+                        "summary": "Create interactive dashboards and reports."
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "personal-dev",
+        "slug": "personal-dev",
+        "title": "Soft Skills & Leadership",
+        "icon": "bi-person-badge",
+        "category": "personal",
+        "featured": false,
+        "salary_range": "N/A",
+        "job_demand": "Universal",
+        "short_desc": "Master communication, leadership, and emotional intelligence.",
+        "long_desc": "Technical skills get you the job, soft skills get you promoted. Learn to lead teams, communicate effectively, and manage your time and emotions.",
+        "level": "All Levels",
+        "time": "2 months",
+        "outcomes": [
+            "Team Leader",
+            "Effective Communicator",
+            "Manager"
+        ],
+        "skills": [
+            "Leadership",
+            "Communication",
+            "Time Management",
+            "Emotional Intelligence"
+        ],
+        "tools": [
+            "Notion",
+            "Trello",
+            "Slack"
+        ],
+        "stages": [
+            {
+                "title": "Communication",
+                "duration": "1 month",
+                "courses": [
+                    {
+                        "id": "effective-comm",
+                        "title": "Effective Communication",
+                        "duration": "8h",
+                        "slug": "effective-comm",
+                        "summary": "Speak and write with clarity and impact."
+                    }
+                ]
+            },
+            {
+                "title": "Leadership",
+                "duration": "1 month",
+                "courses": [
+                    {
+                        "id": "team-leadership",
+                        "title": "Leading Teams",
+                        "duration": "10h",
+                        "slug": "team-leadership",
+                        "summary": "Inspire and motivate your team to achieve goals."
+                    }
+                ]
+            }
+        ]
+    }
+]

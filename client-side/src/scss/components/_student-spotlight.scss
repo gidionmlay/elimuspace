@@ -1,0 +1,210 @@
+// Student Spotlight Section
+.student-spotlight {
+    padding: 6rem 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    position: relative;
+    overflow: hidden;
+
+    .section-title {
+        color: $color-navy;
+        margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+        color: $color-text-light;
+        margin-bottom: 3rem;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .spotlight-container {
+        position: relative;
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    .spotlight-slider {
+        position: relative;
+        overflow: hidden;
+        min-height: 400px; // Adjust based on content
+    }
+
+    .spotlight-slide {
+        display: none;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        align-items: center;
+        opacity: 0;
+        transition: opacity 0.5s ease-in-out;
+
+        &.active {
+            display: grid;
+            opacity: 1;
+            animation: slideIn 0.6s ease-out;
+        }
+
+        @media (min-width: $breakpoint-tablet) {
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+        }
+    }
+
+    .student-image-wrapper {
+        position: relative;
+        display: flex;
+        justify-content: center;
+
+        .student-img {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%; // Circular portrait
+            object-fit: cover;
+            border: 5px solid $color-white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+
+            @media (min-width: $breakpoint-tablet) {
+                width: 350px;
+                height: 350px;
+                border-radius: 30px; // Soft rounded rectangle on larger screens
+            }
+        }
+
+        // Decorative element
+        &::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 100px;
+            height: 100px;
+            background: $color-orange;
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0.2;
+        }
+    }
+
+    .student-content {
+        text-align: center;
+
+        @media (min-width: $breakpoint-tablet) {
+            text-align: left;
+        }
+
+        .quote-icon {
+            font-size: 3rem;
+            color: rgba($color-navy, 0.1);
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .student-quote {
+            font-family: "Caveat", cursive;
+            font-size: 1.8rem;
+            color: $color-navy;
+            line-height: 1.3;
+            margin-bottom: 1.5rem;
+
+            @media (min-width: $breakpoint-tablet) {
+                font-size: 2.2rem;
+            }
+        }
+
+        .student-info {
+            margin-bottom: 2rem;
+
+            h4 {
+                font-size: 1.2rem;
+                font-weight: 700;
+                color: $color-orange;
+                margin-bottom: 0.25rem;
+            }
+
+            p {
+                color: $color-text-light;
+                font-size: 0.95rem;
+            }
+        }
+
+        .achievements {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            justify-content: center;
+
+            @media (min-width: $breakpoint-tablet) {
+                justify-content: flex-start;
+            }
+
+            .achievement-item {
+                display: flex;
+                align-items: center;
+                gap: 0.75rem;
+                background: $color-white;
+                padding: 0.75rem 1.25rem;
+                border-radius: 50px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+
+                i {
+                    color: $color-orange;
+                    font-size: 1.2rem;
+                }
+
+                span {
+                    font-weight: 600;
+                    color: $color-navy;
+                    font-size: 0.9rem;
+                }
+            }
+        }
+    }
+
+    // Navigation Controls
+    .slider-controls {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        margin-top: 2rem;
+
+        @media (min-width: $breakpoint-tablet) {
+            position: absolute;
+            bottom: 0;
+            right: 0;
+            margin-top: 0;
+        }
+
+        .control-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid $color-navy;
+            background: transparent;
+            color: $color-navy;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+
+            &:hover {
+                background: $color-navy;
+                color: $color-white;
+                transform: scale(1.1);
+            }
+        }
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

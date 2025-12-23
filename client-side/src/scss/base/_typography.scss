@@ -1,0 +1,62 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: $font-heading;
+    font-weight: 400; // Bebas Neue usually comes in one weight
+    line-height: 1.1;
+    margin-bottom: $spacing-unit;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+h1 {
+    font-size: 3.5rem;
+
+    @media (min-width: $breakpoint-tablet) {
+        font-size: 4.5rem;
+    }
+}
+
+h2 {
+    font-size: 2.5rem;
+
+    @media (min-width: $breakpoint-tablet) {
+        font-size: 3rem;
+    }
+}
+
+h3 {
+    font-size: 1.75rem;
+}
+
+p {
+    margin-bottom: $spacing-unit;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-white {
+    color: $color-white;
+}
+
+.text-orange {
+    color: $color-orange;
+}
+
+.section-title {
+    margin-bottom: $spacing-unit * 0.5;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: $color-text-light;
+    margin-bottom: $spacing-unit * 3;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}

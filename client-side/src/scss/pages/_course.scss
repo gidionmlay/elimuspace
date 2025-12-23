@@ -1,0 +1,842 @@
+// Course Page Styles
+
+// 1. Course Hero
+.course-hero {
+    background-color: $color-navy;
+    background-image: linear-gradient(135deg, rgba($color-navy, 0.95) 0%, rgba($color-navy, 0.8) 100%), url('https://images.unsplash.com/photo-1587620962725-abab7fe55159?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 8rem 0 6rem;
+    color: $color-white;
+    position: relative;
+
+    .hero-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .hero-text {
+        max-width: 60%;
+
+        @media (max-width: $breakpoint-tablet) {
+            max-width: 100%;
+        }
+    }
+
+    .badges {
+        margin-bottom: 1rem;
+        display: flex;
+        gap: 0.5rem;
+
+        .badge {
+            padding: 0.4rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+
+            &.badge-warning {
+                background-color: #f1c40f;
+                color: $color-navy;
+            }
+
+            &.badge-light {
+                background-color: rgba($color-white, 0.2);
+                color: $color-white;
+            }
+        }
+    }
+
+    .course-title {
+        font-family: $font-heading;
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        line-height: 1.1;
+
+        @media (max-width: $breakpoint-tablet) {
+            font-size: 2.5rem;
+        }
+    }
+
+    .course-subtitle {
+        font-size: 1.2rem;
+        margin-bottom: 2rem;
+        opacity: 0.9;
+        line-height: 1.6;
+    }
+
+    .course-meta {
+        font-size: 0.95rem;
+        opacity: 0.9;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        align-items: center;
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+
+            .rating-val {
+                font-weight: 700;
+                color: #f1c40f;
+                font-size: 1.1rem;
+            }
+
+            .stars {
+                color: #f1c40f;
+                display: flex;
+                gap: 2px;
+            }
+
+            .rating-count {
+                opacity: 0.8;
+                font-size: 0.85rem;
+            }
+        }
+
+        i {
+            margin-right: 0.4rem;
+        }
+    }
+}
+
+// Mobile specific hero actions (visible only on mobile)
+.hero-actions-mobile {
+    display: none; // Hidden by default (desktop)
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+
+    @media (max-width: $breakpoint-tablet) {
+        display: block; // Visible on mobile
+    }
+
+    .price {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+}
+
+// Container for CTA and Main Content
+.relative-container {
+    position: relative;
+    display: flex;
+    gap: 3rem;
+    padding-top: 4rem; // Space for CTA card overlap
+    padding-bottom: 4rem;
+
+    @media (max-width: $breakpoint-tablet) {
+        flex-direction: column;
+        padding-top: 2rem;
+    }
+}
+
+// Floating CTA Card
+.course-cta-card {
+    position: absolute;
+    top: -200px;
+    right: 0;
+    width: 360px;
+    background: $color-white;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+    overflow: hidden;
+    margin-right: 15px; // Align with container padding
+
+    @media (max-width: $breakpoint-tablet) {
+        position: static;
+        width: 100%;
+        margin-right: 0;
+        top: 0;
+        margin-bottom: 2rem;
+    }
+
+    .preview-video {
+        position: relative;
+        height: 200px;
+        cursor: pointer;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .play-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: $color-white;
+            transition: background 0.3s ease;
+
+            i {
+                font-size: 4rem;
+                margin-bottom: 0.5rem;
+                transition: transform 0.3s ease;
+            }
+
+            span {
+                font-weight: 600;
+                letter-spacing: 0.5px;
+            }
+
+            &:hover {
+                background: rgba(0, 0, 0, 0.5);
+
+                i {
+                    transform: scale(1.1);
+                }
+            }
+        }
+    }
+
+    .cta-body {
+        padding: 2rem;
+
+        .price-area {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+
+            .current-price {
+                font-size: 2.2rem;
+                font-weight: 700;
+                color: $color-navy;
+            }
+
+            .original-price {
+                text-decoration: line-through;
+                color: $color-text-light;
+                font-size: 1.1rem;
+            }
+
+            .discount {
+                font-size: 1rem;
+                font-weight: 600;
+                color: $color-text-light;
+            }
+        }
+
+        .promo-text {
+            color: #d32f2f;
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+
+            i {
+                margin-right: 5px;
+            }
+        }
+
+        .btn-block {
+            display: block;
+            width: 100%;
+            margin-bottom: 0.8rem;
+        }
+
+        .btn-lg {
+            padding: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1px solid $color-navy;
+            color: $color-navy;
+            padding: 0.8rem;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s;
+
+            &:hover {
+                background: rgba($color-navy, 0.05);
+            }
+        }
+
+        .guarantee {
+            text-align: center;
+            font-size: 0.8rem;
+            color: $color-text-light;
+            margin-top: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .course-includes {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+
+            li {
+                margin-bottom: 0.8rem;
+                font-size: 0.9rem;
+                color: $color-navy;
+                display: flex;
+                align-items: flex-start;
+
+                i {
+                    margin-right: 0.8rem;
+                    width: 20px;
+                    text-align: center;
+                }
+            }
+        }
+
+        .share-actions {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid #eee;
+
+            a {
+                color: $color-navy;
+                font-size: 0.9rem;
+                font-weight: 600;
+                text-decoration: none;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+    }
+}
+
+// Course Content Column
+.course-main-content {
+    flex: 1;
+    max-width: 65%; // Leave room for floating card on desktop
+
+    @media (max-width: $breakpoint-tablet) {
+        max-width: 100%;
+    }
+}
+
+// Section Base Style
+.section-block {
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background: $color-white;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+.section-heading {
+    font-size: 1.8rem;
+    font-family: $font-heading;
+    color: $color-navy;
+    margin-bottom: 1.5rem;
+}
+
+// 3. What You'll Learn
+.skills-grid-small {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+
+    @media (max-width: $breakpoint-tablet) {
+        grid-template-columns: 1fr;
+    }
+
+    .skill-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.8rem;
+        font-size: 0.95rem;
+        color: $color-text-light;
+
+        i {
+            margin-top: 3px;
+            color: $color-orange; // Using existing variable if available, else #ff6b00
+            font-weight: bold;
+        }
+    }
+}
+
+// 4. Description
+.description-content {
+    &.collapsed {
+        height: 200px;
+        overflow: hidden;
+        position: relative;
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(transparent, $color-white);
+        }
+    }
+
+    p {
+        margin-bottom: 1rem;
+        line-height: 1.6;
+        color: $color-text-light;
+    }
+
+    ul {
+        margin-left: 1.5rem;
+        margin-bottom: 1rem;
+
+        li {
+            margin-bottom: 0.5rem;
+            color: $color-text-light;
+        }
+    }
+}
+
+.btn-text-expand {
+    background: none;
+    border: none;
+    color: $color-orange;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 0;
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    &:hover {
+        opacity: 0.8;
+    }
+
+    i {
+        transition: transform 0.3s;
+    }
+
+    &.expanded i {
+        transform: rotate(180deg);
+    }
+}
+
+// 5. Curriculum Accordion
+.accordion {
+    .accordion-item {
+        border: 1px solid #eee;
+        margin-bottom: -1px; // Collapse borders
+
+        &:first-child {
+            border-radius: 8px 8px 0 0;
+        }
+
+        &:last-child {
+            border-radius: 0 0 8px 8px;
+            margin-bottom: 0;
+        }
+    }
+
+    .accordion-header {
+        padding: 1rem 1.5rem;
+        background: #f8f9fa;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: background 0.2s;
+
+        &:hover {
+            background: #f0f2f5;
+        }
+
+        .header-left {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-weight: 700;
+            color: $color-navy;
+
+            .toggle-icon {
+                font-size: 0.9rem;
+                transition: transform 0.3s;
+            }
+        }
+
+        .header-right {
+            font-size: 0.9rem;
+            color: $color-text-light;
+        }
+
+        &.active {
+            .toggle-icon {
+                transform: rotate(180deg);
+            }
+        }
+    }
+
+    .accordion-body {
+        display: none; // Hidden by default
+        padding: 0;
+        background: $color-white;
+
+        &.active {
+            display: block; // JS will toggle this
+        }
+
+        .lesson-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+
+            .lesson-item {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 0.8rem 1.5rem;
+                border-bottom: 1px solid #eee;
+                font-size: 0.95rem;
+
+                &:last-child {
+                    border-bottom: none;
+                }
+
+                .lesson-left {
+                    display: flex;
+                    align-items: center;
+                    gap: 0.8rem;
+                    color: $color-navy;
+
+                    i {
+                        color: $color-text-light;
+                        font-size: 1rem;
+                    }
+                }
+
+                .lesson-right {
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    font-size: 0.9rem;
+                    color: $color-text-light;
+
+                    .preview-text {
+                        color: $color-orange;
+                        font-weight: 600;
+                        cursor: pointer;
+
+                        &:hover {
+                            text-decoration: underline;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// 6. Instructor
+.instructor-card {
+    .instructor-header {
+        display: flex;
+        gap: 1.5rem;
+        margin-bottom: 1.5rem;
+        align-items: center;
+
+        @media (max-width: $breakpoint-tablet) {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .instructor-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .instructor-info {
+            h3 {
+                font-family: $font-heading;
+                font-size: 1.5rem;
+                color: $color-orange;
+                margin-bottom: 0.2rem;
+            }
+
+            .role {
+                font-weight: 500;
+                color: $color-navy;
+                margin-bottom: 0.8rem;
+            }
+
+            .instructor-stats {
+                display: flex;
+                gap: 1rem;
+                font-size: 0.9rem;
+                color: $color-text-light;
+
+                i {
+                    color: #f1c40f;
+                }
+            }
+        }
+    }
+
+    .instructor-bio {
+        margin-bottom: 1.5rem;
+        line-height: 1.6;
+        color: $color-text-light;
+    }
+
+    .instructor-social {
+        display: flex;
+        gap: 1rem;
+
+        @media (max-width: $breakpoint-tablet) {
+            justify-content: center;
+        }
+
+        a {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background: rgba($color-navy, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: $color-navy;
+            transition: all 0.3s;
+
+            &:hover {
+                background: $color-navy;
+                color: $color-white;
+            }
+        }
+    }
+}
+
+// 7. Student Reviews
+.review-stats {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: 3rem;
+    align-items: center;
+
+    @media (max-width: $breakpoint-tablet) {
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .avg-rating {
+        text-align: center;
+
+        .number {
+            font-size: 4rem;
+            font-weight: 700;
+            color: $color-navy;
+            line-height: 1;
+        }
+
+        .stars {
+            color: #f1c40f;
+            margin: 0.5rem 0;
+        }
+
+        p {
+            color: $color-text-light;
+            font-size: 0.9rem;
+        }
+    }
+
+    .rating-bars {
+        flex: 1;
+        width: 100%;
+
+        .rating-bar-row {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.5rem;
+            font-size: 0.9rem;
+            color: $color-navy;
+
+            .bar-container {
+                flex: 1;
+                height: 8px;
+                background: #eee;
+                border-radius: 4px;
+                overflow: hidden;
+
+                .bar-fill {
+                    height: 100%;
+                    background: $color-orange; // Was #888, changing to brand color mostly
+                }
+            }
+        }
+    }
+}
+
+.reviews-list {
+    .review-item {
+        padding: 1.5rem 0;
+        border-bottom: 1px solid #eee;
+
+        &:last-child {
+            border-bottom: none;
+        }
+
+        .review-user {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+
+            .user-avatar {
+                width: 40px;
+                height: 40px;
+                background: $color-navy;
+                color: $color-white;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 0.9rem;
+                margin-right: 1rem;
+            }
+
+            .user-info {
+                flex: 1;
+
+                h4 {
+                    font-size: 1rem;
+                    font-weight: 700;
+                    margin: 0;
+                    color: $color-navy;
+                }
+
+                .stars-small {
+                    font-size: 0.8rem;
+                    color: #f1c40f;
+                }
+            }
+
+            .review-date {
+                font-size: 0.85rem;
+                color: $color-text-light;
+            }
+        }
+
+        .review-text {
+            color: $color-text-light;
+            line-height: 1.5;
+        }
+    }
+}
+
+// 8. Pricing Section (Extra)
+.pricing-section {
+    padding: 3rem 0 6rem;
+    background: #f8f9fa;
+
+    .pricing-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        margin-top: 3rem;
+
+        @media (max-width: $breakpoint-tablet) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .pricing-card {
+        background: $color-white;
+        border-radius: 10px;
+        padding: 2rem;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        position: relative;
+        border: 1px solid transparent;
+        transition: transform 0.3s;
+
+        &:hover {
+            transform: translateY(-5px);
+        }
+
+        &.popular {
+            border: 2px solid $color-orange;
+
+            .badge-pop {
+                position: absolute;
+                top: -12px;
+                left: 50%;
+                transform: translateX(-50%);
+                background: $color-orange;
+                color: $color-white;
+                padding: 4px 12px;
+                border-radius: 20px;
+                font-size: 0.8rem;
+                font-weight: 700;
+                text-transform: uppercase;
+            }
+        }
+
+        h3 {
+            font-family: $font-heading;
+            font-size: 1.5rem;
+            color: $color-navy;
+            margin-bottom: 0.5rem;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: $color-orange;
+            margin-bottom: 1.5rem;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 2rem;
+
+            li {
+                margin-bottom: 0.8rem;
+                color: $color-text-light;
+                display: flex;
+                align-items: center;
+                gap: 0.5rem;
+
+                i {
+                    color: #2ecc71;
+                }
+            }
+        }
+    }
+}
+
+// 9. Related Courses (using existing grid)
+.related-courses {
+    padding: 3rem 0;
+}
+
+// 10. Footer CTA
+// Using existing styles or simple specific
+.footer-cta {
+    padding: 5rem 0;
+    background: linear-gradient(135deg, $color-navy 0%, lighten($color-navy, 10%) 100%);
+    color: $color-white;
+
+    h2 {
+        font-family: $font-heading;
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+    }
+}

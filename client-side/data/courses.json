@@ -1,0 +1,335 @@
+[
+  {
+    "id": "ui-ux-design",
+    "title": "UI/UX Design Foundations",
+    "subtitle": "Master the art of creating beautiful, user-centered digital experiences",
+    "category": "Design",
+    "price": "Free",
+    "image": "https://images.unsplash.com/photo-1586717791821-3f44a5638d0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Learn the principles of user interface and user experience design to create intuitive digital products.",
+    "long_desc": "This comprehensive course covers the essential principles of UI/UX design. You will learn how to conduct user research, create wireframes and prototypes, and design high-fidelity interfaces. We will explore color theory, typography, and accessibility standards to ensure your designs are not only beautiful but also inclusive. By the end of this course, you will have a solid portfolio project to showcase your skills.",
+    "lessons": 24,
+    "duration": "8 weeks",
+    "level": "Beginner",
+    "rating": 4.8,
+    "review_count": 1247,
+    "students_enrolled": 12500,
+    "last_updated": "December 2024",
+    "language": "English",
+    "what_you_learn": [
+      "User Research & Personas",
+      "Wireframing & Prototyping",
+      "Visual Design Principles",
+      "Usability Testing",
+      "Design Systems",
+      "Accessibility Standards"
+    ],
+    "modules": [
+      "Introduction to UI/UX",
+      "Understanding the User",
+      "Interaction Design",
+      "Visual Design Basics",
+      "Prototyping with Figma",
+      "Final Project"
+    ],
+    "instructor": {
+      "name": "Sarah Johnson",
+      "title": "Senior UX Designer at Google",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+      "bio": "Sarah is a passionate UX designer with over 10 years of experience creating user-centered digital products. She has worked with Fortune 500 companies and startups alike, helping them build intuitive interfaces that users love.",
+      "students": 45000,
+      "courses": 8,
+      "rating": 4.9,
+      "social": {
+        "linkedin": "#",
+        "twitter": "#",
+        "website": "#"
+      }
+    },
+    "requirements": [
+      "No prior design experience required",
+      "A computer with internet access",
+      "Willingness to learn and practice",
+      "Figma account (free version is fine)"
+    ],
+    "target_audience": [
+      "Aspiring UX/UI designers looking to start their career",
+      "Developers who want to improve their design skills",
+      "Product managers seeking to understand design principles",
+      "Entrepreneurs building their own products",
+      "Anyone interested in creating better user experiences"
+    ],
+    "resources": {
+      "videos": 45,
+      "articles": 12,
+      "downloadable": 8,
+      "exercises": 15
+    },
+    "reviews": [
+      {
+        "name": "Michael Chen",
+        "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+        "rating": 5,
+        "date": "2 weeks ago",
+        "comment": "This course completely changed my perspective on design. Sarah's teaching style is clear and engaging, and the projects are practical and relevant."
+      },
+      {
+        "name": "Emily Rodriguez",
+        "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+        "rating": 5,
+        "date": "1 month ago",
+        "comment": "Best UI/UX course I've taken! The content is well-structured and easy to follow. I landed my first design job thanks to the portfolio project."
+      },
+      {
+        "name": "David Kim",
+        "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80",
+        "rating": 4,
+        "date": "2 months ago",
+        "comment": "Great course with solid fundamentals. Would have loved more advanced topics, but perfect for beginners."
+      }
+    ]
+  },
+  {
+    "id": "web-development-bootcamp",
+    "title": "Full-Stack Web Development",
+    "category": "Development",
+    "price": "Paid",
+    "image": "https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Become a full-stack developer with this intensive bootcamp covering HTML, CSS, JS, Node.js, and React.",
+    "long_desc": "Launch your career as a web developer. This bootcamp takes you from zero to hero, covering the full stack technologies. You'll build responsive websites, create dynamic applications with React, and manage data with Node.js and MongoDB. The course emphasizes best practices, clean code, and real-world project development.",
+    "lessons": 120,
+    "duration": "12 weeks",
+    "level": "Intermediate",
+    "rating": 4.9,
+    "what_you_learn": [
+      "HTML5 & CSS3 Mastery",
+      "JavaScript ES6+",
+      "React.js & Redux",
+      "Node.js & Express",
+      "Database Management (MongoDB)"
+    ],
+    "modules": [
+      "Web Foundations",
+      "JavaScript Deep Dive",
+      "Frontend with React",
+      "Backend with Node.js",
+      "Full Stack Deployment"
+    ]
+  },
+  {
+    "id": "data-science-intro",
+    "title": "Introduction to Data Science",
+    "category": "Data Science",
+    "price": "Free",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Discover the world of data. Learn Python, pandas, and data visualization to analyze real-world datasets.",
+    "long_desc": "Data is the new oil. In this course, you will learn how to extract insights from data using Python. We cover the core libraries like NumPy and Pandas for data manipulation, and Matplotlib and Seaborn for visualization. You'll also get a gentle introduction to machine learning concepts.",
+    "lessons": 30,
+    "duration": "6 weeks",
+    "level": "Beginner",
+    "rating": 4.7,
+    "what_you_learn": [
+      "Python Programming Basics",
+      "Data Manipulation with Pandas",
+      "Data Visualization",
+      "Exploratory Data Analysis",
+      "Intro to Machine Learning"
+    ],
+    "modules": [
+      "Python Setup & Basics",
+      "NumPy & Pandas",
+      "Data Visualization Tools",
+      "Statistical Analysis",
+      "Capstone Project"
+    ]
+  },
+  {
+    "id": "digital-marketing-101",
+    "title": "Digital Marketing Masterclass",
+    "category": "Marketing",
+    "price": "Paid",
+    "image": "https://images.unsplash.com/photo-1533750516457-a7f992034fec?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Master SEO, social media marketing, email campaigns, and analytics to grow any business online.",
+    "long_desc": "This course covers everything you need to know to become a digital marketing expert. Learn how to optimize websites for search engines (SEO), run effective social media ad campaigns, build email lists, and analyze traffic using Google Analytics. Perfect for entrepreneurs and marketing professionals.",
+    "lessons": 45,
+    "duration": "5 weeks",
+    "level": "All Levels",
+    "rating": 4.6,
+    "what_you_learn": [
+      "SEO Strategies",
+      "Social Media Marketing",
+      "Content Strategy",
+      "Email Marketing",
+      "Google Analytics"
+    ],
+    "modules": [
+      "Marketing Fundamentals",
+      "Search Engine Optimization",
+      "Social Media Platforms",
+      "Paid Advertising (PPC)",
+      "Analytics & Reporting"
+    ]
+  },
+  {
+    "id": "python-automation",
+    "title": "Automate the Boring Stuff with Python",
+    "category": "Development",
+    "price": "Free",
+    "image": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Learn how to use Python to write programs that do in minutes what would take you hours to do by hand.",
+    "long_desc": "Don't spend your time doing repetitive tasks. Learn Python automation to handle file management, web scraping, spreadsheet processing, and email sending automatically. This practical course focuses on scripts that save you time immediately.",
+    "lessons": 15,
+    "duration": "4 weeks",
+    "level": "Beginner",
+    "rating": 4.8,
+    "what_you_learn": [
+      "Python Syntax",
+      "File I/O",
+      "Web Scraping",
+      "Excel & PDF Automation",
+      "Email Automation"
+    ],
+    "modules": [
+      "Python Basics",
+      "Working with Files",
+      "Web Scraping with BeautifulSoup",
+      "Automating Excel",
+      "Task Scheduling"
+    ]
+  },
+  {
+    "id": "machine-learning-basics",
+    "title": "Machine Learning A-Z",
+    "category": "Data Science",
+    "price": "Paid",
+    "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Learn to create Machine Learning Algorithms in Python from two Data Science experts.",
+    "long_desc": "Dive deep into the world of Machine Learning. This course covers everything from data preprocessing to building complex models like Deep Learning and Natural Language Processing. You will build predictive models and robust algorithms.",
+    "lessons": 50,
+    "duration": "10 weeks",
+    "level": "Advanced",
+    "rating": 4.9,
+    "what_you_learn": [
+      "Regression & Classification",
+      "Clustering",
+      "Deep Learning",
+      "Natural Language Processing",
+      "Model Evaluation"
+    ],
+    "modules": [
+      "Data Preprocessing",
+      "Regression Models",
+      "Classification Algorithms",
+      "Clustering",
+      "Deep Learning Intro"
+    ]
+  },
+  {
+    "id": "graphic-design-essentials",
+    "title": "Graphic Design Essentials",
+    "category": "Design",
+    "price": "Free",
+    "image": "https://images.unsplash.com/photo-1626785774573-4b799314346d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Master the basics of graphic design using Adobe Photoshop, Illustrator, and InDesign.",
+    "long_desc": "Kickstart your creative career with this graphic design essentials course. You will learn the fundamental theory of design and how to apply it using industry-standard tools. Create logos, brochures, social media graphics, and more.",
+    "lessons": 20,
+    "duration": "6 weeks",
+    "level": "Beginner",
+    "rating": 4.5,
+    "what_you_learn": [
+      "Design Theory",
+      "Adobe Photoshop",
+      "Adobe Illustrator",
+      "Typography",
+      "Layout Design"
+    ],
+    "modules": [
+      "Intro to Graphic Design",
+      "Working with Images",
+      "Vector Graphics",
+      "Typography Mastery",
+      "Print Project"
+    ]
+  },
+  {
+    "id": "cybersecurity-fundamentals",
+    "title": "Cybersecurity Fundamentals",
+    "category": "Technology",
+    "price": "Paid",
+    "image": "https://images.unsplash.com/photo-1614064641938-3bbee52942c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Understand the threats and defenses in the digital world. Learn network security and ethical hacking basics.",
+    "long_desc": "Security is paramount in the digital age. This course introduces you to the core concepts of cybersecurity, including network security, cryptography, and risk management. You'll also explore the basics of ethical hacking to understand how attacks happen.",
+    "lessons": 25,
+    "duration": "7 weeks",
+    "level": "Intermediate",
+    "rating": 4.7,
+    "what_you_learn": [
+      "Network Security",
+      "Cryptography",
+      "Threat Management",
+      "Identity Management",
+      "Ethical Hacking Basics"
+    ],
+    "modules": [
+      "Security Principles",
+      "Network Defenses",
+      "Cryptography",
+      "Risk Management",
+      "Security Operations"
+    ]
+  },
+  {
+    "id": "business-strategy",
+    "title": "Business Strategy & Leadership",
+    "category": "Business",
+    "price": "Paid",
+    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Learn how to formulate and execute successful business strategies and lead teams effectively.",
+    "long_desc": "Navigate the complex business landscape with confidence. This course focuses on strategic thinking, decision making, and leadership. Learn how to analyze markets, identify competitive advantages, and inspire teams to achieve organizational goals.",
+    "lessons": 18,
+    "duration": "5 weeks",
+    "level": "Intermediate",
+    "rating": 4.6,
+    "what_you_learn": [
+      "Strategic Analysis",
+      "Competitive Advantage",
+      "Leadership Styles",
+      "Change Management",
+      "Business Ethics"
+    ],
+    "modules": [
+      "Strategic Planning",
+      "Market Analysis",
+      "Leadership Fundamentals",
+      "Managing Change",
+      "Ethical Leadership"
+    ]
+  },
+  {
+    "id": "mobile-app-dev",
+    "title": "Mobile App Development with Flutter",
+    "category": "Development",
+    "price": "Free",
+    "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+    "short_desc": "Build beautiful native apps for iOS and Android using a single codebase with Flutter.",
+    "long_desc": "Flutter is transforming mobile development. This course teaches you how to build high-performance, cross-platform apps using Dart and Flutter. tailored for both Android and iOS. You will build a complete clone of a popular app as your final project.",
+    "lessons": 35,
+    "duration": "9 weeks",
+    "level": "Intermediate",
+    "rating": 4.8,
+    "what_you_learn": [
+      "Dart Programming",
+      "Flutter Widgets",
+      "State Management",
+      "API Integration",
+      "App Deployment"
+    ],
+    "modules": [
+      "Dart Basics",
+      "Flutter Intro",
+      "Building UIs",
+      "Data & APIs",
+      "Publishing Apps"
+    ]
+  }
+]

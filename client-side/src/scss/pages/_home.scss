@@ -1,0 +1,479 @@
+// Featured Courses Section
+// Skills Section
+.skills-section {
+    padding: 5rem 0;
+    background-color: $color-bg-light;
+    overflow: hidden;
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        align-items: center;
+
+        @media (min-width: $breakpoint-desktop) {
+            grid-template-columns: 1fr 2fr;
+        }
+    }
+
+    .skills-text {
+        text-align: center;
+
+        @media (min-width: $breakpoint-desktop) {
+            text-align: left;
+            max-width: 350px;
+        }
+
+        .skills-title {
+            font-family: $font-heading;
+            font-size: 2.5rem;
+            color: $color-navy;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+        }
+
+        .skills-subtitle {
+            font-family: $font-body;
+            font-size: 1.1rem;
+            color: $color-text-light;
+            line-height: 1.6;
+        }
+    }
+
+    .skills-cards-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+
+        @media (min-width: $breakpoint-tablet) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (min-width: $breakpoint-desktop) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    .skill-card {
+        background: $color-white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: $shadow-sm;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); // Smooth spring-like transition
+        cursor: pointer;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+
+        &:hover {
+            transform: translateY(-6px); // Anti-gravity lift
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1), 0 0 20px rgba(255, 107, 0, 0.1); // Soft glow
+
+            .skill-card-img img {
+                transform: scale(1.03);
+            }
+
+            .skill-arrow {
+                transform: translateX(5px);
+                color: $color-orange;
+            }
+        }
+
+        &-img {
+            height: 160px;
+            overflow: hidden;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.6s ease;
+            }
+        }
+
+        &-body {
+            padding: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .skill-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            font-size: 0.85rem;
+            color: $color-text-light;
+            margin-bottom: 0.5rem;
+            background: rgba(0, 0, 0, 0.03);
+            padding: 4px 8px;
+            border-radius: 4px;
+            width: fit-content;
+        }
+
+        &-title {
+            font-family: $font-body; // Using body font for card titles as per typical Udemy style, or stick to Heading if preferred. Request said "Title: Generative AI..."
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: $color-navy;
+            margin-bottom: 1rem;
+            flex-grow: 1;
+        }
+
+        &-footer {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: auto;
+        }
+
+        .skill-arrow {
+            font-size: 1.2rem;
+            color: $color-text-light;
+            transition: all 0.3s ease;
+        }
+    }
+}
+
+.courses {
+    padding: 5rem 0;
+    background-color: $color-bg-light;
+
+    .course-card {
+        border: none;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+
+        &:hover {
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            transform: translateY(-5px);
+
+            .course-img img {
+                transform: scale(1.1);
+            }
+        }
+
+        .course-img {
+            height: 180px;
+            overflow: hidden;
+            border-radius: 12px 12px 0 0;
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: transform 0.5s ease;
+            }
+        }
+
+        .course-content {
+            padding: 1.5rem;
+            background: $color-white;
+            border-radius: 0 0 12px 12px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+
+            h3 {
+                font-size: 1.25rem;
+                margin-bottom: 0.5rem;
+                color: $color-navy;
+                line-height: 1.3;
+            }
+
+            p {
+                font-size: 0.9rem;
+                color: $color-text-light;
+                margin-bottom: 1rem;
+                line-height: 1.5;
+                flex-grow: 1;
+                min-height: 3em;
+                display: -webkit-box;
+                -webkit-line-clamp: 2;
+                -webkit-box-orient: vertical;
+                overflow: hidden;
+            }
+
+            .course-meta {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding-top: 1rem;
+                border-top: 1px solid #eee;
+                margin-top: auto;
+
+                span {
+                    font-size: 0.85rem;
+                    color: $color-text-light;
+                    display: flex;
+                    align-items: center;
+                    gap: 5px;
+                }
+
+                .btn-link {
+                    color: $color-orange;
+                    font-weight: 600;
+                    font-size: 0.9rem;
+
+                    &:hover {
+                        color: $color-navy;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Mesh Skills Section
+.mesh-skills-section {
+    padding: 5rem 0;
+    // Subtle linear gradient aligned with hero section (assuming hero uses blue/navy tones)
+    background: linear-gradient(180deg, rgba($color-bg-light, 0.5) 0%, rgba($color-white, 1) 100%);
+    position: relative;
+    overflow: hidden;
+
+    // Optional decorative element (soft abstract shape)
+    &::before {
+        content: '';
+        position: absolute;
+        top: -10%;
+        right: -5%;
+        width: 300px;
+        height: 300px;
+        background: radial-gradient(circle, rgba($color-orange, 0.05) 0%, rgba(255, 255, 255, 0) 70%);
+        border-radius: 50%;
+        z-index: 0;
+    }
+
+    .container {
+        position: relative;
+        z-index: 1;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: $color-navy;
+        margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+        font-size: 1.1rem;
+        color: $color-text-light;
+        font-weight: 300;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .mb-5 {
+        margin-bottom: 3rem;
+    }
+
+    .mesh-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+
+        @media (min-width: $breakpoint-tablet) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (min-width: $breakpoint-desktop) {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+
+    .mesh-card {
+        background: $color-white;
+        border: 1px solid rgba($color-navy, 0.1); // Mesh line effect
+        padding: 2rem;
+        border-radius: 12px;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        height: 100%;
+        position: relative;
+
+        &:hover {
+            transform: scale(1.05) translateY(-5px); // Scale up + Anti-gravity lift
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+            border-color: rgba($color-orange, 0.3); // Highlight mesh line
+            z-index: 2;
+
+            .mesh-icon {
+                background: $color-orange;
+                color: $color-white;
+                transform: rotateY(180deg);
+            }
+
+            .mesh-link {
+                color: $color-orange;
+                padding-left: 5px;
+            }
+        }
+
+        .mesh-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba($color-navy, 0.05);
+            color: $color-navy;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1.25rem;
+            transition: all 0.5s ease;
+        }
+
+        .mesh-title {
+            font-family: $font-body;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: $color-navy;
+            margin-bottom: 0.75rem;
+        }
+
+        .mesh-desc {
+            font-size: 0.95rem;
+            color: $color-text-light;
+            line-height: 1.5;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .mesh-link {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: $color-navy;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            margin-top: auto;
+
+            i {
+                font-size: 1rem;
+            }
+        }
+    }
+}
+
+// Career Pathways Section
+.career-pathways {
+    padding: 5rem 0;
+    background-color: $color-white;
+
+    .pathway-card {
+        padding: 2rem;
+        border-radius: 12px;
+        background: $color-bg-light;
+        transition: all 0.3s ease;
+        text-align: center;
+        border: 1px solid transparent;
+        cursor: pointer;
+
+        &:hover {
+            background: $color-white;
+            box-shadow: $shadow-lg;
+            border-color: rgba(255, 107, 0, 0.1);
+            transform: scale(1.03);
+
+            .icon-box {
+                background: $color-orange;
+                color: $color-white;
+                transform: rotateY(180deg);
+            }
+        }
+
+        .icon-box {
+            width: 60px;
+            height: 60px;
+            background: rgba(255, 107, 0, 0.1);
+            color: $color-orange;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin: 0 auto 1.5rem;
+            transition: all 0.5s ease;
+        }
+
+        h3 {
+            font-size: 1.2rem;
+            color: $color-navy;
+            margin-bottom: 0.5rem;
+        }
+
+        p {
+            font-size: 0.9rem;
+            color: $color-text-light;
+            margin-bottom: 1rem;
+        }
+
+        .learn-more {
+            font-size: 0.85rem;
+            color: $color-orange;
+            font-weight: 600;
+            opacity: 0;
+            transform: translateY(10px);
+            transition: all 0.3s ease;
+        }
+
+        &:hover .learn-more {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
+
+// How It Works Section
+.how-it-works {
+    padding: 5rem 0;
+    background-color: $color-navy-light;
+    color: $color-white;
+    position: relative;
+
+    .step-card {
+        text-align: center;
+        padding: 2rem;
+        position: relative;
+
+        .step-icon {
+            width: 80px;
+            height: 80px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: $color-orange;
+            margin: 0 auto 1.5rem;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .step-number {
+            position: absolute;
+            top: 0;
+            right: 20%;
+            font-size: 4rem;
+            font-family: $font-heading;
+            color: rgba(255, 255, 255, 0.03);
+            z-index: 0;
+        }
+    }
+}

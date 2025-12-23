@@ -1,0 +1,49 @@
+.btn {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    font-family: $font-body;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    text-align: center;
+    font-size: 1rem;
+
+    &-primary {
+        background-color: $color-orange;
+        color: $color-white;
+        box-shadow: $shadow-md;
+
+        &:hover {
+            background-color: $color-orange-hover;
+            transform: translateY(-2px);
+            box-shadow: $shadow-lg;
+        }
+    }
+
+    &-outline {
+        background-color: transparent;
+        border: 2px solid $color-white;
+        color: $color-white;
+
+        &:hover {
+            background-color: $color-white;
+            color: $color-navy;
+            transform: translateY(-2px);
+        }
+    }
+
+    &-text {
+        color: $color-orange;
+        font-weight: 700;
+        padding: 0;
+        background: none;
+        border: none;
+
+        &:hover {
+            text-decoration: underline;
+            color: $color-orange-hover;
+        }
+    }
+}
